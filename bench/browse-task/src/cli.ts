@@ -1,6 +1,6 @@
 // npm run bench -- [--scenarios lookup,form,booking,shop] [--runs 3]
 //   [--policies ultrafast,legacy] [--stack local|prod]
-//   [--chat-model deepseek/deepseek-v4.1-flash] [--cascade-model openrouter:google/gemini-2.5-flash]
+//   [--chat-model deepseek/deepseek-v4.1-flash] [--cascade-model openrouter:google/gemini-3.5-flash-lite]
 //   [--prompt task|free|manual|agent] [--no-build]
 // --scenarios accepts the groups @live (the 10 real-site scenarios) @om2w (Online-Mind2Web sample), @webvoyager (WebVoyager sample), @wtb and @wtb-e2e (WebTestBench QA apps), e.g. @live or form,@live
 

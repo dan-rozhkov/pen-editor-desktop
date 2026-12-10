@@ -40,7 +40,7 @@ npm run report -- results/<папка>          # пересобрать summary
 |---|---|---|
 | `--chat-model` | `deepseek/deepseek-v4.1-flash` | модель чата; подменяется в каждом `/api/chat`, пикер не участвует |
 | `--policies` | `ultrafast` | `BROWSE_STEP_POLICY` бэкенда; через запятую |
-| `--cascade-model` | из `.env`/конфига (`gemini-2.5-flash`) | `BROWSE_CASCADE_MODEL`: каскад в legacy, текст полей в обеих политиках |
+| `--cascade-model` | из `.env`/конфига (`gemini-3.5-flash-lite`) | `BROWSE_CASCADE_MODEL`: каскад в legacy, текст полей в обеих политиках |
 | `--prompt` | `task` | `task`: промпт велит отдать всё одному `browse_task`; `free`: голая задача, агент решает сам |
 | `--stack` | `local` | `prod`: прод-фронт и прод-бэкенд, политика неизвестна, логов бэкенда нет |
 | `--runs` | 3 | прогонов каждого сценария; сценарии чередуются по кругам |
@@ -68,7 +68,7 @@ npm run report -- results/<папка>          # пересобрать summary
 |---|---|
 | `BENCH_LIVE_END_URL` | страница, которую читаем после хода (корзина, страница подтверждения) |
 | `BENCH_LIVE_END_CHECK` | чек-лист на естественном языке: что должно быть в конечном состоянии |
-| `BENCH_JUDGE_MODEL` | модель судьи, по умолчанию `google/gemini-2.5-flash` (OpenRouter) |
+| `BENCH_JUDGE_MODEL` | модель судьи, по умолчанию `google/gemini-3.5-flash-lite` (OpenRouter); до 10.12.2026 — `gemini-2.5-flash`, снята с OpenRouter. Новый судья совпал со старым в 55 из 60 вердиктов и чуть мягче |
 
 Без `END_URL` и `END_CHECK` оракул молча пропускается (старое поведение).
 

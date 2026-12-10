@@ -14,7 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { BACKEND_DIR } from "./paths.ts";
 
-export const JUDGE_MODEL = () => process.env.BENCH_JUDGE_MODEL || "google/gemini-2.5-flash";
+export const JUDGE_MODEL = () => process.env.BENCH_JUDGE_MODEL || "google/gemini-3.5-flash-lite";
 
 export type JudgeVerdict = "complete" | "partial" | "fail" | "unknown";
 
