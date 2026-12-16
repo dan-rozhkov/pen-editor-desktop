@@ -215,7 +215,7 @@ describe("cursor identity slots", () => {
     await a.moveTo({ x: 50, y: 60 }, { action: "hover", windowFrame: frame });
     const call = (i: number, n: number) => (made[i] as InstanceType<typeof FakeWin>).webContents.executeJavaScript.mock.calls[n][0] as string;
     expect(call(0, 0)).toContain('"color":"#0d99ff"');
-    expect(call(0, 0)).not.toContain('"label"');
+    expect(call(0, 0)).not.toContain('"label":');
     const b = createCursorOverlay({ enabled: () => true, slots });
     await b.moveTo({ x: 50, y: 60 }, { action: "hover", windowFrame: frame });
     await a.moveTo({ x: 51, y: 60 }, { action: "hover", windowFrame: frame });

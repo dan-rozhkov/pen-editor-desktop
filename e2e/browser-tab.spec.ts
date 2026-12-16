@@ -4886,7 +4886,9 @@ test("browser snapshot/perform: a plain text field's floating role=button sugges
     };
     await timeType("Count", "1");
     const baselineMs = await timeType("Count", "12345");
-    const plainMs = await timeType("Notes", "Some plain note");
+    // As long as the baseline text: plain inputs are typed key by key (~17ms per
+    // character since browser-agent v0.4.11), and that is not what this measures.
+    const plainMs = await timeType("Notes", "Plain");
     expect(plainMs - baselineMs).toBeLessThan(700);
   } finally {
     await app.close().catch(() => {});
