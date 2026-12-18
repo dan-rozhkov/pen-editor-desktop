@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 While on `0.x`, minor bumps may include breaking changes.
 
+## [0.9.9](https://github.com/dan-rozhkov/pen-editor-desktop/compare/v0.9.8...v0.9.9) (2026-12-18)
+
+
+### Features
+
+* **deps:** update @sideform/browser-agent to v0.5.2 ([84738d6](https://github.com/dan-rozhkov/pen-editor-desktop/commit/84738d69db9e546488f1375241a61ef696d2f52f))
+* **deps:** update @sideform/browser-agent to v0.5.2 ([e3580e4](https://github.com/dan-rozhkov/pen-editor-desktop/commit/e3580e449028c4fe880aba33bd682d758ac9e623))
+
 ## [0.9.8](https://github.com/dan-rozhkov/pen-editor-desktop/compare/v0.9.7...v0.9.8) (2026-11-05)
 
 
