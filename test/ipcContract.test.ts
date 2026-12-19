@@ -14,7 +14,7 @@ import { BROWSER_COMMANDS, PAGE_DRIVING_COMMANDS } from "../src/main/browserComm
  * torn down by a matching removeListener (see the comment in window.ts — every
  * close/reopen cycle otherwise leaks a listener).
  *
- * Keep this table and the "IPC channels" section of CLAUDE.md in sync.
+ * This table is the source of truth for IPC channels; CLAUDE.md points here.
  */
 const CHANNELS: { name: string; direction: "main->renderer" | "renderer->main" }[] = [
   { name: "menu:command", direction: "main->renderer" },
